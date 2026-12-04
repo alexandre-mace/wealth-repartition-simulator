@@ -32,5 +32,10 @@
     "tailwindcss": "^4.3.3",
     "typescript": "^5"
   },
-  "packageManager": "pnpm@10.33.0"
+  "packageManager": "pnpm@10.33.0",
+  "pnpm": {
+    "overrides": {
+      "cross-spawn@7": "^7.1.2"
+    }
+  }
 }
